@@ -11,4 +11,4 @@ Wallpapers for the Mirage launcher. The app downloads them on demand, so they do
 1. Put the full image in `full/<id>.webp` and the preview in `thumbs/<id>.webp`.
 2. Add an entry to `wallpapers.json`.
 3. Push to `main`. jsDelivr caches files for up to 12 hours; purge with
-   `https://purge.jsdelivr.net/gh/lali3000/mirage-wallpapers@main/wallpapers.json`.
+   `https://purge.jsdelivr.net/gh/codeylalit/mirage-wallpapers@main/wallpapers.json`.
