@@ -1,14 +1,138 @@
 {
-  "version": 1,
+  "version": 2,
   "baseUrl": "https://cdn.jsdelivr.net/gh/codeylalit/mirage-wallpapers@main/",
   "wallpapers": [
     {
-      "id": "mirage_night",
-      "name": "Mirage Night",
-      "thumb": "thumbs/mirage_night.webp",
-      "full": "full/mirage_night.webp",
+      "id": "dune_ripples",
+      "name": "Dune Ripples",
+      "thumb": "thumbs/dune_ripples.webp",
+      "full": "full/dune_ripples.webp",
       "width": 1440,
-      "height": 3200
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_Dune_Ripples_(51834877328).jpg"
+    },
+    {
+      "id": "comet_dunes",
+      "name": "Comet Dunes",
+      "thumb": "thumbs/comet_dunes.webp",
+      "full": "full/comet_dunes.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Comet-Tsuchinshan-ATLAS_over_Dune_Summits_(54071774439).jpg"
+    },
+    {
+      "id": "galactic_ridge",
+      "name": "Galactic Ridge",
+      "thumb": "thumbs/galactic_ridge.webp",
+      "full": "full/galactic_ridge.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_a_Dune_Ridge_(53908885943).jpg"
+    },
+    {
+      "id": "white_sands",
+      "name": "White Sands",
+      "thumb": "thumbs/white_sands.webp",
+      "full": "full/white_sands.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "CC0",
+      "author": "Doug Gates mcgrue",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_in_White_Sands_National_Monument_(Unsplash).jpg"
+    },
+    {
+      "id": "desert_skies",
+      "name": "Desert Skies",
+      "thumb": "thumbs/desert_skies.webp",
+      "full": "full/desert_skies.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "CC0",
+      "author": "Jared Evans chromogenic",
+      "source": "https://commons.wikimedia.org/wiki/File:Desert_Skies_(Unsplash).jpg"
+    },
+    {
+      "id": "fiery_sunset",
+      "name": "Fiery Sunset",
+      "thumb": "thumbs/fiery_sunset.webp",
+      "full": "full/fiery_sunset.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "NPS Photo",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiery_Sunset_(fc23769a-155d-451f-6730-d0c4f7a8fd04).JPG"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "thumb": "thumbs/aurora.webp",
+      "full": "full/aurora.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Denali National Park and Preserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Aurora_Borealis_Over_Mount_Fellows_(7957742884).jpg"
+    },
+    {
+      "id": "stone_arch",
+      "name": "Stone Arch",
+      "thumb": "thumbs/stone_arch.webp",
+      "full": "full/stone_arch.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Arches National Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_over_Turret_Arch_(9642135158).jpg"
+    },
+    {
+      "id": "joshua_night",
+      "name": "Joshua Night",
+      "thumb": "thumbs/joshua_night.webp",
+      "full": "full/joshua_night.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Joshua Tree National Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Joshua_tree_at_Night_(53433006777).jpg"
+    },
+    {
+      "id": "desert_galaxy",
+      "name": "Desert Galaxy",
+      "thumb": "thumbs/desert_galaxy.webp",
+      "full": "full/desert_galaxy.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Joshua Tree National Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_through_a_Joshua_Tree_(36773577222).jpg"
+    },
+    {
+      "id": "cholla_glow",
+      "name": "Cholla Glow",
+      "thumb": "thumbs/cholla_glow.webp",
+      "full": "full/cholla_glow.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Joshua Tree National Park",
+      "source": "https://commons.wikimedia.org/wiki/File:Teddy_Bear_Cholla_and_the_Milky_Way_(53433933301).jpg"
+    },
+    {
+      "id": "venus_dunes",
+      "name": "Venus Rising",
+      "thumb": "thumbs/venus_dunes.webp",
+      "full": "full/venus_dunes.webp",
+      "width": 1440,
+      "height": 3200,
+      "license": "Public domain",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus_Over_Dunes_(39916414910).jpg"
     }
   ]
 }
