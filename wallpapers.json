@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "baseUrl": "https://cdn.jsdelivr.net/gh/lali3000/mirage-wallpapers@main/",
+  "wallpapers": [
+    {
+      "id": "mirage_night",
+      "name": "Mirage Night",
+      "thumb": "thumbs/mirage_night.webp",
+      "full": "full/mirage_night.webp",
+      "width": 1440,
+      "height": 3200
+    }
+  ]
+}
